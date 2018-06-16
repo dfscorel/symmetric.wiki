@@ -1,0 +1,9 @@
+- xcode:https://developer.apple.com/xcode/
+- xcode command line: http://blog.sciencenet.cn/blog-287062-936117.html
+- c program: http://c.biancheng.net/cpp/html/3160.html
+- homebrew: https://mac-setup.wildflame.org/homebrew.html
+- code:https://studio.code.org/s/express/stage/2/puzzle/1
+- ss:https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases
+- mac配置：https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6
+- swithyomega:https://github.com/FelisCatus/SwitchyOmega/releases
+- xxnet: https://github.com/XX-net/XX-Net/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E4%BD%BF%E7%94%A8-SwitchyOmega
